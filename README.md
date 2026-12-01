@@ -10,7 +10,7 @@ dependencies:
     github: garnet-engine/spirv-cross.cr
 ```
 
-`shards install` runs `make -C native`, which compiles the vendored, unmodified SPIRV-Cross sources (tag `vulkan-sdk-1.4.363.0`, C API 0.68) into `native/libspirv-cross.a`. It needs a C++17 compiler, `make` and `ar`. See [native/UPSTREAM](native/UPSTREAM) for provenance.
+`shards install` runs `make -C native`, which compiles the vendored, unmodified SPIRV-Cross sources (tag `vulkan-sdk-1.4.363.0`, C API 0.68) into `native/libspirv-cross.a`. It needs a C++17 compiler, `make` and `ar`. On Windows, run it from a Visual Studio developer environment with GNU make and Git Bash: the sources are compiled with MSVC (`cl`, dynamic CRT) into `native/spirv-cross.lib`. CI builds and tests macOS, Linux and Windows. See [native/UPSTREAM](native/UPSTREAM) for provenance.
 
 ## Usage
 
