@@ -1,0 +1,11 @@
+name: spirv_cross
+version: 0.1.0
+crystal: ">= 1.19.1"
+license: MIT
+description: Typed Crystal bindings to SPIRV-Cross for GLSL, ESSL, MSL and HLSL translation
+scripts:
+  postinstall: make -C native
+development_dependencies:
+  spirv:
+    github: garnet-engine/spirv.cr
+    branch: main

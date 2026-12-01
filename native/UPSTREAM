@@ -1,0 +1,6 @@
+SPIRV-Cross https://github.com/KhronosGroup/SPIRV-Cross
+tag vulkan-sdk-1.4.363.0
+revision f11ba9f0b21ba8fc15153d50a2a1ae31ab1cf8f7
+archive sha256 92b0458889ed77eac9892b3be5a41e3cf716849fd90f39632e159e555abf3d03
+Apache-2.0 license in vendor/LICENSE and vendor/LICENSES; unmodified library sources and headers
+(main.cpp, the C++ backend and the test corpora are omitted).
